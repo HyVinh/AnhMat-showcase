@@ -1,0 +1,10 @@
+{
+  "name": "anhmat-showcase",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mã mẫu của Ánh Mắt, ứng dụng trợ lý thị giác tiếng Việt cho người khiếm thị",
+  "license": "UNLICENSED",
+  "scripts": {
+    "test": "node test/seat_logic.test.js && node --test test/ocr_layout.test.js"
+  }
+}
